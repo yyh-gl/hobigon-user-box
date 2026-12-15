@@ -2,7 +2,7 @@ version: '3.7'
 services:
   db:
     # mysql:8.0（M1 Macのためにダイジェストで指定）
-    image: mysql@sha256:f0ef1d92fa650fcfa5b85f1d82bb1a56a6dd579bf256b8f8f2a5a0b1b61c8b0b
+    image: mysql@sha256:b2d806b60b499a55279a781a292f057263190c4a769e81cd18af013b31ebee92
     ports:
       - "13306:3306"
     volumes:
